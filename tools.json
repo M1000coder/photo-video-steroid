@@ -1,0 +1,102 @@
+[
+  {
+    "name": "Exposure value",
+    "kind": "ev",
+    "unit": "EV"
+  },
+  {
+    "name": "Print DPI",
+    "kind": "ratio",
+    "unit": "dpi"
+  },
+  {
+    "name": "Print size from pixels",
+    "kind": "ratio",
+    "unit": "in"
+  },
+  {
+    "name": "Aspect ratio",
+    "kind": "ratio",
+    "unit": ":1"
+  },
+  {
+    "name": "File size estimate",
+    "kind": "mul",
+    "unit": "MB"
+  },
+  {
+    "name": "Storage cards needed",
+    "kind": "ratio",
+    "unit": "cards"
+  },
+  {
+    "name": "Video bitrate size",
+    "kind": "mul",
+    "unit": "MB"
+  },
+  {
+    "name": "Timelapse frames",
+    "kind": "mul",
+    "unit": "frames"
+  },
+  {
+    "name": "Timelapse duration",
+    "kind": "ratio",
+    "unit": "s"
+  },
+  {
+    "name": "Focal length crop",
+    "kind": "mul",
+    "unit": "mm"
+  },
+  {
+    "name": "Depth of field factor",
+    "kind": "ratio",
+    "unit": "x"
+  },
+  {
+    "name": "Light falloff",
+    "kind": "percent",
+    "unit": "%"
+  },
+  {
+    "name": "Shoot quote",
+    "kind": "quote",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Day rate margin",
+    "kind": "margin",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Price per edited photo",
+    "kind": "ratio",
+    "unit": "\u20ac"
+  },
+  {
+    "name": "Backup drives needed",
+    "kind": "ratio",
+    "unit": "drives"
+  },
+  {
+    "name": "Battery runtime",
+    "kind": "ratio",
+    "unit": "h"
+  },
+  {
+    "name": "Frame rate slow motion",
+    "kind": "ratio",
+    "unit": "x"
+  },
+  {
+    "name": "Resolution megapixels",
+    "kind": "mul",
+    "unit": "MP"
+  },
+  {
+    "name": "Delivery time estimate",
+    "kind": "ratio",
+    "unit": "h"
+  }
+]
